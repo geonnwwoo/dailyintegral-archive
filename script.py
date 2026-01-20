@@ -26,7 +26,7 @@ chrome_options.add_argument("--headless=new")
 chrome_options.add_argument("--disable-gpu")
 chrome_options.add_argument("--window-size=700,938")
 
-CROP_BOX = (35, 220, 665, 355)
+CROP_BOX = (35, 220, 665, 350)
 POPUP_BUTTON_XPATH = "//button[@aria-label='Close']"
 
 CHECK_INTERVAL_SECONDS = 60 * 60  # 1 hour
